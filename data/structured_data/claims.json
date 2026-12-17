@@ -1,0 +1,193 @@
+[
+  {
+    "claim_id": "CLM-1001",
+    "policy_number": "POLICY-5001",
+    "incident_date": "2026-02-10",
+    "claim_status": "registered",
+    "vehicle_type": "sedan",
+    "damage_type": "windscreen",
+    "severity": "minor",
+    "reported_description": "Crack across front windscreen after road debris impact",
+    "estimated_damage_amount": 12000,
+    "assigned_team": "motor_assessment",
+    "evidence_present": [
+      "incident_description",
+      "front_photo",
+      "policy_schedule"
+    ],
+    "evidence_missing": []
+  },
+  {
+    "claim_id": "CLM-1002",
+    "policy_number": "POLICY-5002",
+    "incident_date": "2026-03-18",
+    "claim_status": "under_review",
+    "vehicle_type": "hatchback",
+    "damage_type": "front_bumper",
+    "severity": "moderate",
+    "reported_description": "Front bumper damaged in parking collision",
+    "estimated_damage_amount": 28000,
+    "assigned_team": "motor_assessment",
+    "evidence_present": [
+      "incident_description",
+      "photos",
+      "policy_schedule"
+    ],
+    "evidence_missing": []
+  },
+  {
+    "claim_id": "CLM-1003",
+    "policy_number": "POLICY-5003",
+    "incident_date": "2026-05-04",
+    "claim_status": "pending_documents",
+    "vehicle_type": "SUV",
+    "damage_type": "rear_door",
+    "severity": "moderate",
+    "reported_description": "Rear door dented in side impact",
+    "estimated_damage_amount": 32000,
+    "assigned_team": "claims_operations",
+    "evidence_present": [
+      "incident_description",
+      "policy_schedule"
+    ],
+    "evidence_missing": [
+      "close_up_damage_photos"
+    ]
+  },
+  {
+    "claim_id": "CLM-1004",
+    "policy_number": "POLICY-5004",
+    "incident_date": "2026-10-18",
+    "claim_status": "under_review",
+    "vehicle_type": "hatchback",
+    "damage_type": "front_bumper",
+    "severity": "moderate",
+    "reported_description": "Front bumper damaged in a low-speed collision",
+    "estimated_damage_amount": 42000,
+    "assigned_team": "motor_assessment",
+    "evidence_present": [
+      "incident_description",
+      "front_photo",
+      "policy_schedule",
+      "vehicle_registration"
+    ],
+    "evidence_missing": [
+      "police_report_if_required"
+    ]
+  },
+  {
+    "claim_id": "CLM-1005",
+    "policy_number": "POLICY-5005",
+    "incident_date": "2026-02-12",
+    "claim_status": "pending_review",
+    "vehicle_type": "sedan",
+    "damage_type": "side_mirror",
+    "severity": "minor",
+    "reported_description": "Left side mirror damaged in a narrow-lane incident",
+    "estimated_damage_amount": 9000,
+    "assigned_team": "claims_review",
+    "evidence_present": [
+      "incident_description",
+      "photos"
+    ],
+    "evidence_missing": [
+      "current_policy_schedule"
+    ]
+  },
+  {
+    "claim_id": "CLM-1006",
+    "policy_number": "POLICY-5006",
+    "incident_date": "2026-07-21",
+    "claim_status": "registered",
+    "vehicle_type": "SUV",
+    "damage_type": "rear_bumper",
+    "severity": "moderate",
+    "reported_description": "Rear bumper damage after another vehicle reversed into insured vehicle",
+    "estimated_damage_amount": 36000,
+    "assigned_team": "motor_assessment",
+    "evidence_present": [
+      "incident_description",
+      "photos",
+      "policy_schedule"
+    ],
+    "evidence_missing": []
+  },
+  {
+    "claim_id": "CLM-1007",
+    "policy_number": "POLICY-5007",
+    "incident_date": "2026-08-12",
+    "claim_status": "escalated",
+    "vehicle_type": "sedan",
+    "damage_type": "front_fender",
+    "severity": "major",
+    "reported_description": "Front fender damage reported after policy cancellation date",
+    "estimated_damage_amount": 68000,
+    "assigned_team": "claims_review",
+    "evidence_present": [
+      "incident_description",
+      "photos",
+      "policy_schedule"
+    ],
+    "evidence_missing": []
+  },
+  {
+    "claim_id": "CLM-1008",
+    "policy_number": "POLICY-5008",
+    "incident_date": "2026-08-03",
+    "claim_status": "registered",
+    "vehicle_type": "hatchback",
+    "damage_type": "theft",
+    "severity": "major",
+    "reported_description": "Vehicle reported missing from residential parking area",
+    "estimated_damage_amount": 520000,
+    "assigned_team": "claims_operations",
+    "evidence_present": [
+      "incident_description",
+      "vehicle_registration",
+      "policy_schedule"
+    ],
+    "evidence_missing": [
+      "police_report",
+      "keys_information"
+    ]
+  },
+  {
+    "claim_id": "CLM-1009",
+    "policy_number": "POLICY-5009",
+    "incident_date": "2026-09-11",
+    "claim_status": "closed",
+    "vehicle_type": "sedan",
+    "damage_type": "engine_failure",
+    "severity": "major",
+    "reported_description": "Engine stopped during routine use; no collision reported",
+    "estimated_damage_amount": 74000,
+    "assigned_team": "claims_review",
+    "evidence_present": [
+      "incident_description",
+      "policy_schedule",
+      "inspection_note"
+    ],
+    "evidence_missing": []
+  },
+  {
+    "claim_id": "CLM-1010",
+    "policy_number": "POLICY-5010",
+    "incident_date": "2026-11-02",
+    "claim_status": "registered",
+    "vehicle_type": "SUV",
+    "damage_type": "fire_damage",
+    "severity": "major",
+    "reported_description": "Fire damage reported in engine compartment",
+    "estimated_damage_amount": 125000,
+    "assigned_team": "claims_review",
+    "evidence_present": [
+      "incident_description",
+      "photos",
+      "policy_schedule"
+    ],
+    "evidence_missing": [
+      "fire_authority_report",
+      "inspection_findings"
+    ]
+  }
+]

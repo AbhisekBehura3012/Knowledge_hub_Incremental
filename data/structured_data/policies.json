@@ -1,0 +1,112 @@
+[
+  {
+    "policy_number": "POLICY-5001",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2026-12-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 650000,
+    "deductible_inr": 2000,
+    "status": "active"
+  },
+  {
+    "policy_number": "POLICY-5002",
+    "policy_type": "third_party_only",
+    "document_id": "POL-002",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2026-12-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 0,
+    "deductible_inr": 0,
+    "status": "active"
+  },
+  {
+    "policy_number": "POLICY-5003",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2026-04-01",
+    "expiry_date": "2027-03-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 720000,
+    "deductible_inr": 2500,
+    "status": "active"
+  },
+  {
+    "policy_number": "POLICY-5004",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2026-12-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 580000,
+    "deductible_inr": 2000,
+    "status": "active"
+  },
+  {
+    "policy_number": "POLICY-5005",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2025-01-01",
+    "expiry_date": "2025-12-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 500000,
+    "deductible_inr": 2000,
+    "status": "expired"
+  },
+  {
+    "policy_number": "POLICY-5006",
+    "policy_type": "third_party_only",
+    "document_id": "POL-002",
+    "effective_date": "2026-02-01",
+    "expiry_date": "2027-01-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 0,
+    "deductible_inr": 0,
+    "status": "active"
+  },
+  {
+    "policy_number": "POLICY-5007",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2026-12-31",
+    "cancelled_effective_date": "2026-08-01",
+    "insured_declared_value": 610000,
+    "deductible_inr": 2000,
+    "status": "cancelled"
+  },
+  {
+    "policy_number": "POLICY-5008",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2026-05-01",
+    "expiry_date": "2027-04-30",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 800000,
+    "deductible_inr": 3000,
+    "status": "active"
+  },
+  {
+    "policy_number": "POLICY-5009",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2026-01-01",
+    "expiry_date": "2026-12-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 450000,
+    "deductible_inr": 2000,
+    "status": "active"
+  },
+  {
+    "policy_number": "POLICY-5010",
+    "policy_type": "comprehensive",
+    "document_id": "POL-001",
+    "effective_date": "2026-06-01",
+    "expiry_date": "2027-05-31",
+    "cancelled_effective_date": null,
+    "insured_declared_value": 900000,
+    "deductible_inr": 3500,
+    "status": "active"
+  }
+]

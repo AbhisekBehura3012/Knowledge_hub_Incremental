@@ -1,0 +1,21 @@
+Repair Estimate Validation
+
+Purpose
+
+Validate that an indicative repair estimate is traceable and internally consistent.
+
+Procedure
+
+1. Confirm that vehicle type, damage type and severity are present.
+2. Generate line items using the approved repair rate card.
+3. Check that part quantities and labour hours are non-negative.
+4. Apply depreciation and deductible rules only when the applicable policy schedule is available.
+5. Record assumptions, exclusions and whether the estimate is preliminary.
+
+Validation Rules
+
+The same tool inputs and rate-card version must produce the same total. An estimate is not a final repair authorisation or settlement amount. If a required part or rate is missing, refer the estimate for review rather than inventing a price.
+
+Output
+
+Store itemised parts, labour, tax assumptions, total, currency, rate-card version and calculation timestamp.

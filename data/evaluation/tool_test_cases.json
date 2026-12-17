@@ -1,0 +1,72 @@
+[
+  {
+    "test_id": "T01",
+    "tool": "get_claim_details",
+    "input": {
+      "claim_id": "CLM-1004"
+    },
+    "expected": "success",
+    "assertions": [
+      "claim_id=CLM-1004",
+      "policy_number=POLICY-5004"
+    ]
+  },
+  {
+    "test_id": "T02",
+    "tool": "get_claim_details",
+    "input": {
+      "claim_id": "CLM-9999"
+    },
+    "expected": "CLAIM_NOT_FOUND"
+  },
+  {
+    "test_id": "T03",
+    "tool": "lookup_policy_coverage",
+    "input": {
+      "policy_number": "POLICY-5004",
+      "incident_date": "2026-10-18",
+      "damage_type": "front_bumper"
+    },
+    "expected": "needs_review"
+  },
+  {
+    "test_id": "T04",
+    "tool": "lookup_policy_coverage",
+    "input": {
+      "policy_number": "POLICY-5005",
+      "incident_date": "2026-02-12",
+      "damage_type": "side_mirror"
+    },
+    "expected": "not_covered"
+  },
+  {
+    "test_id": "T05",
+    "tool": "lookup_policy_coverage",
+    "input": {
+      "policy_number": "POLICY-5002",
+      "incident_date": "2026-03-18",
+      "damage_type": "front_bumper"
+    },
+    "expected": "not_covered"
+  },
+  {
+    "test_id": "T06",
+    "tool": "calculate_repair_estimate",
+    "input": {
+      "damage_type": "front_bumper",
+      "vehicle_type": "hatchback",
+      "severity": "moderate"
+    },
+    "expected": "deterministic_total"
+  },
+  {
+    "test_id": "T07",
+    "tool": "calculate_repair_estimate",
+    "input": {
+      "damage_type": "unknown_part",
+      "vehicle_type": "hatchback",
+      "severity": "moderate"
+    },
+    "expected": "VALIDATION_ERROR"
+  }
+]

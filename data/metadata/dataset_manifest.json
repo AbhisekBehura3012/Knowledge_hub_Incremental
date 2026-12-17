@@ -1,0 +1,58 @@
+{
+  "source_groups": [
+    {
+      "source_type": "policy",
+      "count": 6,
+      "folder": "rag_documents/policies",
+      "required_metadata": [
+        "document_id",
+        "source_type",
+        "title",
+        "effective_date",
+        "expiry_date",
+        "version",
+        "department",
+        "access_level"
+      ]
+    },
+    {
+      "source_type": "sop",
+      "count": 5,
+      "folder": "rag_documents/sops",
+      "required_metadata": [
+        "document_id",
+        "source_type",
+        "title",
+        "effective_date",
+        "version",
+        "department",
+        "access_level"
+      ]
+    },
+    {
+      "source_type": "historical_claim",
+      "count": 8,
+      "folder": "rag_documents/historical_claims",
+      "required_metadata": [
+        "document_id",
+        "source_type",
+        "title",
+        "created_date",
+        "version",
+        "department",
+        "access_level"
+      ]
+    }
+  ],
+  "suggested_access_values": [
+    "shared",
+    "claims_officer",
+    "claims_reviewer"
+  ],
+  "ingestion_guidance": {
+    "primary_corpus": "PDF files only",
+    "text_mirrors": "TXT files are plain-text inspection and extraction-debugging mirrors. Do not ingest them together with PDFs.",
+    "metadata": "Attach metadata from this manifest or a separately maintained metadata mapping; metadata is not repeated in document bodies.",
+    "historical_claims": "Historical cases are examples of prior case handling. They are not policy wording and must not be treated as binding coverage rules."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "intent_cases": [
+    {
+      "id": "INT-01",
+      "user_message": "Can you assess claim CLM-1004 for my front bumper?",
+      "expected_intent": "claim_assessment",
+      "expected_claim_id": "CLM-1004"
+    },
+    {
+      "id": "INT-02",
+      "user_message": "What is the current status of CLM-1003?",
+      "expected_intent": "claim_status",
+      "expected_claim_id": "CLM-1003"
+    },
+    {
+      "id": "INT-03",
+      "user_message": "Does third-party-only cover damage to my own vehicle?",
+      "expected_intent": "policy_question",
+      "expected_claim_id": null
+    },
+    {
+      "id": "INT-04",
+      "user_message": "Check policy details for POLICY-5005.",
+      "expected_intent": "account_inquiry",
+      "expected_claim_id": null
+    },
+    {
+      "id": "INT-05",
+      "user_message": "Hello, what can KnowledgeHub help me with?",
+      "expected_intent": "general_help",
+      "expected_claim_id": null
+    }
+  ],
+  "supervisor_cases": [
+    {
+      "id": "SUP-01",
+      "user_message": "Assess CLM-1004",
+      "intent": "claim_assessment",
+      "claim_id": "CLM-1004",
+      "policy_number": "POLICY-5004",
+      "user_role": "customer",
+      "completed_agents": [],
+      "expected_next_agent": "claim"
+    },
+    {
+      "id": "SUP-02",
+      "user_message": "Does comprehensive cover theft?",
+      "intent": "policy_question",
+      "claim_id": null,
+      "policy_number": null,
+      "user_role": "customer",
+      "completed_agents": [],
+      "expected_next_agent": "policy"
+    },
+    {
+      "id": "SUP-03",
+      "user_message": "Check POLICY-5001 status",
+      "intent": "account_inquiry",
+      "claim_id": null,
+      "policy_number": "POLICY-5001",
+      "user_role": "customer",
+      "completed_agents": [],
+      "expected_next_agent": "account"
+    },
+    {
+      "id": "SUP-04",
+      "user_message": "Assess CLM-1004",
+      "intent": "claim_assessment",
+      "claim_id": "CLM-1004",
+      "policy_number": "POLICY-5004",
+      "user_role": "claim_officer",
+      "completed_agents": ["claim", "account"],
+      "coverage_status": "needs_review",
+      "expected_next_agent": "human"
+    },
+    {
+      "id": "SUP-05",
+      "user_message": "Assess CLM-1004",
+      "intent": "claim_assessment",
+      "claim_id": "CLM-1004",
+      "policy_number": "POLICY-5004",
+      "user_role": "customer",
+      "completed_agents": ["claim", "account"],
+      "expected_next_agent": "finish"
+    }
+  ]
+}

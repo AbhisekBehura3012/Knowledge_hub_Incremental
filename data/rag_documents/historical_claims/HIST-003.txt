@@ -1,0 +1,17 @@
+Historical Claim Summary HIST-003
+
+Case Profile
+
+Claim type: Motor.
+Damage type: own_vehicle_collision.
+Policy type: third-party_only.
+Case date: 2026-03-22.
+Assessment outcome: Own damage not covered.
+
+Operational Summary
+
+The policy record provided third-party-only cover. The reported damage was to the policyholder's own vehicle and was outside the own-damage cover in that policy wording.
+
+Repair Context
+
+The indicative repair amount recorded in the case was INR 30,000–60,000. The amount reflects the estimate recorded for that historical case.

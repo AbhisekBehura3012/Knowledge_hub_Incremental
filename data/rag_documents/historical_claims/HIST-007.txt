@@ -1,0 +1,17 @@
+Historical Claim Summary HIST-007
+
+Case Profile
+
+Claim type: Motor.
+Damage type: fire_damage.
+Policy type: comprehensive.
+Case date: 2026-06-07.
+Assessment outcome: Investigation pending.
+
+Operational Summary
+
+The cause of fire required investigation. Supporting authority documentation and inspection findings were requested.
+
+Repair Context
+
+The indicative repair amount recorded in the case was INR 75,000–1,50,000. The amount reflects the estimate recorded for that historical case.

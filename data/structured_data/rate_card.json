@@ -1,0 +1,78 @@
+{
+  "rate_card_id": "RC-2026-01",
+  "currency": "INR",
+  "version": "1.0",
+  "damage_types": {
+    "front_bumper": {
+      "parts": {
+        "bumper_cover": 14500,
+        "clips_and_brackets": 1800,
+        "paint_material": 4200
+      },
+      "labour_hours": 5
+    },
+    "rear_bumper": {
+      "parts": {
+        "bumper_cover": 13800,
+        "clips_and_brackets": 1600,
+        "paint_material": 4000
+      },
+      "labour_hours": 5
+    },
+    "windscreen": {
+      "parts": {
+        "windscreen_glass": 8500,
+        "adhesive_kit": 900
+      },
+      "labour_hours": 2
+    },
+    "rear_door": {
+      "parts": {
+        "door_panel_repair_material": 6200,
+        "paint_material": 3800
+      },
+      "labour_hours": 6
+    },
+    "side_mirror": {
+      "parts": {
+        "mirror_assembly": 4200
+      },
+      "labour_hours": 1.5
+    },
+    "front_fender": {
+      "parts": {
+        "fender_panel": 9800,
+        "paint_material": 3500
+      },
+      "labour_hours": 4
+    },
+    "engine_failure": {
+      "parts": {
+        "diagnostic_allowance": 3500
+      },
+      "labour_hours": 8
+    },
+    "theft": {
+      "parts": {},
+      "labour_hours": 0
+    },
+    "fire_damage": {
+      "parts": {
+        "inspection_allowance": 5000
+      },
+      "labour_hours": 0
+    }
+  },
+  "labour_rate_per_hour": {
+    "hatchback": 900,
+    "sedan": 1000,
+    "SUV": 1200
+  },
+  "severity_multiplier": {
+    "minor": 0.75,
+    "moderate": 1.0,
+    "major": 1.35
+  },
+  "tax_rate": 0.18,
+  "calculation_note": "Training-only indicative estimate. No final settlement or repair authorisation."
+}

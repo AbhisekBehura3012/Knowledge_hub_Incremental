@@ -1,0 +1,375 @@
+{
+  "mode": "mock",
+  "disclaimer": "Mocked/offline evaluation verifies plumbing and deterministic logic only; it does not represent live Gemini model or embedding accuracy.",
+  "intent": {
+    "mode": "mock",
+    "note": "Mocked results verify contract/plumbing only and do not represent live Gemini accuracy.",
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "api_errors": 0,
+    "accuracy_pct": 100.0,
+    "avg_latency_ms": 0.02,
+    "details": [
+      {
+        "id": "INT-01",
+        "status": "passed",
+        "expected": "claim_assessment",
+        "predicted": "claim_assessment",
+        "latency_ms": 0.04
+      },
+      {
+        "id": "INT-02",
+        "status": "passed",
+        "expected": "claim_status",
+        "predicted": "claim_status",
+        "latency_ms": 0.01
+      },
+      {
+        "id": "INT-03",
+        "status": "passed",
+        "expected": "policy_question",
+        "predicted": "policy_question",
+        "latency_ms": 0.01
+      },
+      {
+        "id": "INT-04",
+        "status": "passed",
+        "expected": "account_inquiry",
+        "predicted": "account_inquiry",
+        "latency_ms": 0.01
+      },
+      {
+        "id": "INT-05",
+        "status": "passed",
+        "expected": "general_help",
+        "predicted": "general_help",
+        "latency_ms": 0.01
+      }
+    ]
+  },
+  "supervisor": {
+    "mode": "mock",
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "api_errors": 0,
+    "accuracy_pct": 100.0,
+    "avg_latency_ms": 0.01,
+    "details": [
+      {
+        "id": "SUP-01",
+        "status": "passed",
+        "expected": "claim",
+        "predicted": "claim",
+        "latency_ms": 0.03
+      },
+      {
+        "id": "SUP-02",
+        "status": "passed",
+        "expected": "policy",
+        "predicted": "policy",
+        "latency_ms": 0.01
+      },
+      {
+        "id": "SUP-03",
+        "status": "passed",
+        "expected": "account",
+        "predicted": "account",
+        "latency_ms": 0.01
+      },
+      {
+        "id": "SUP-04",
+        "status": "passed",
+        "expected": "human",
+        "predicted": "human",
+        "latency_ms": 0.01
+      },
+      {
+        "id": "SUP-05",
+        "status": "passed",
+        "expected": "finish",
+        "predicted": "finish",
+        "latency_ms": 0.01
+      }
+    ]
+  },
+  "rag": {
+    "mode": "mock",
+    "total": 18,
+    "passed": 9,
+    "failed": 9,
+    "api_errors": 0,
+    "accuracy_pct": 50.0,
+    "avg_latency_ms": 8.63,
+    "details": [
+      {
+        "id": "Q01",
+        "status": "failed",
+        "expected_any": [
+          "SOP-001"
+        ],
+        "retrieved": [
+          "POL-002",
+          "SOP-002",
+          "SOP-003",
+          "SOP-004",
+          "SOP-005"
+        ],
+        "latency_ms": 10.3
+      },
+      {
+        "id": "Q02",
+        "status": "failed",
+        "expected_any": [
+          "SOP-002"
+        ],
+        "retrieved": [
+          "HIST-002",
+          "HIST-007",
+          "HIST-008",
+          "POL-002"
+        ],
+        "latency_ms": 8.14
+      },
+      {
+        "id": "Q03",
+        "status": "failed",
+        "expected_any": [
+          "SOP-003"
+        ],
+        "retrieved": [
+          "POL-002",
+          "POL-003",
+          "POL-006",
+          "SOP-004",
+          "SOP-005"
+        ],
+        "latency_ms": 7.42
+      },
+      {
+        "id": "Q04",
+        "status": "passed",
+        "expected_any": [
+          "POL-002"
+        ],
+        "retrieved": [
+          "HIST-001",
+          "HIST-003",
+          "HIST-005",
+          "POL-002",
+          "SOP-001"
+        ],
+        "latency_ms": 8.1
+      },
+      {
+        "id": "Q05",
+        "status": "passed",
+        "expected_any": [
+          "POL-001",
+          "POL-003"
+        ],
+        "retrieved": [
+          "HIST-001",
+          "HIST-002",
+          "POL-003",
+          "SOP-002"
+        ],
+        "latency_ms": 7.34
+      },
+      {
+        "id": "Q06",
+        "status": "passed",
+        "expected_any": [
+          "POL-001",
+          "POL-003"
+        ],
+        "retrieved": [
+          "POL-001",
+          "POL-005",
+          "SOP-003",
+          "SOP-004"
+        ],
+        "latency_ms": 9.01
+      },
+      {
+        "id": "Q07",
+        "status": "passed",
+        "expected_any": [
+          "POL-006"
+        ],
+        "retrieved": [
+          "POL-001",
+          "POL-005",
+          "POL-006",
+          "SOP-003",
+          "SOP-005"
+        ],
+        "latency_ms": 7.42
+      },
+      {
+        "id": "Q08",
+        "status": "passed",
+        "expected_any": [
+          "POL-004",
+          "SOP-002"
+        ],
+        "retrieved": [
+          "POL-001",
+          "POL-002",
+          "SOP-002",
+          "SOP-005"
+        ],
+        "latency_ms": 8.25
+      },
+      {
+        "id": "Q09",
+        "status": "passed",
+        "expected_any": [
+          "POL-005"
+        ],
+        "retrieved": [
+          "POL-001",
+          "POL-005",
+          "SOP-001",
+          "SOP-003"
+        ],
+        "latency_ms": 7.34
+      },
+      {
+        "id": "Q10",
+        "status": "passed",
+        "expected_any": [
+          "SOP-001",
+          "SOP-005"
+        ],
+        "retrieved": [
+          "POL-004",
+          "SOP-001",
+          "SOP-002",
+          "SOP-004"
+        ],
+        "latency_ms": 11.85
+      },
+      {
+        "id": "Q11",
+        "status": "failed",
+        "expected_any": [
+          "SOP-004"
+        ],
+        "retrieved": [
+          "HIST-003",
+          "HIST-005",
+          "SOP-001",
+          "SOP-005"
+        ],
+        "latency_ms": 10.14
+      },
+      {
+        "id": "Q12",
+        "status": "passed",
+        "expected_any": [
+          "HIST-001",
+          "POL-001"
+        ],
+        "retrieved": [
+          "HIST-001",
+          "HIST-004",
+          "HIST-006",
+          "POL-001",
+          "POL-004"
+        ],
+        "latency_ms": 8.91
+      },
+      {
+        "id": "Q13",
+        "status": "failed",
+        "expected_any": [
+          "SOP-005"
+        ],
+        "retrieved": [
+          "HIST-003",
+          "POL-001",
+          "SOP-001",
+          "SOP-003",
+          "SOP-004"
+        ],
+        "latency_ms": 9.59
+      },
+      {
+        "id": "Q14",
+        "status": "failed",
+        "expected_any": [
+          "POL-004"
+        ],
+        "retrieved": [
+          "HIST-004",
+          "POL-001",
+          "POL-002",
+          "SOP-003",
+          "SOP-005"
+        ],
+        "latency_ms": 7.39
+      },
+      {
+        "id": "Q15",
+        "status": "failed",
+        "expected_any": [
+          "SOP-003"
+        ],
+        "retrieved": [
+          "HIST-004",
+          "HIST-005",
+          "HIST-006",
+          "HIST-007",
+          "POL-001"
+        ],
+        "latency_ms": 8.1
+      },
+      {
+        "id": "Q16",
+        "status": "failed",
+        "expected_any": [
+          "POL-006"
+        ],
+        "retrieved": [
+          "HIST-001",
+          "HIST-002",
+          "HIST-008",
+          "POL-001",
+          "POL-003"
+        ],
+        "latency_ms": 8.71
+      },
+      {
+        "id": "Q17",
+        "status": "passed",
+        "expected_any": [
+          "POL-005"
+        ],
+        "retrieved": [
+          "POL-001",
+          "POL-002",
+          "POL-005",
+          "SOP-001"
+        ],
+        "latency_ms": 9.46
+      },
+      {
+        "id": "Q18",
+        "status": "failed",
+        "expected_any": [
+          "HIST-006"
+        ],
+        "retrieved": [
+          "HIST-007",
+          "POL-001",
+          "SOP-001",
+          "SOP-003",
+          "SOP-005"
+        ],
+        "latency_ms": 7.87
+      }
+    ]
+  }
+}

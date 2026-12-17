@@ -1,0 +1,17 @@
+Historical Claim Summary HIST-004
+
+Case Profile
+
+Claim type: Motor.
+Damage type: theft.
+Policy type: comprehensive.
+Case date: 2026-04-02.
+Assessment outcome: Additional evidence requested.
+
+Operational Summary
+
+The vehicle was reported missing. An authority acknowledgement and keys information were requested before the theft assessment could proceed.
+
+Repair Context
+
+The indicative repair amount recorded in the case was INR 2,00,000–5,00,000. The amount reflects the estimate recorded for that historical case.

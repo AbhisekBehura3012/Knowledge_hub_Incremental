@@ -1,0 +1,17 @@
+Historical Claim Summary HIST-006
+
+Case Profile
+
+Claim type: Motor.
+Damage type: engine_failure.
+Policy type: comprehensive.
+Case date: 2026-05-11.
+Assessment outcome: Excluded after assessment.
+
+Operational Summary
+
+No accidental event was documented. The assessment considered the mechanical-breakdown exclusion in the applicable policy wording.
+
+Repair Context
+
+The indicative repair amount recorded in the case was INR 40,000–80,000. The amount reflects the estimate recorded for that historical case.

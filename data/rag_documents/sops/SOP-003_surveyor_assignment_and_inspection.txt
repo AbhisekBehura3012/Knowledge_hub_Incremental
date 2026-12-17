@@ -1,0 +1,24 @@
+Surveyor Assignment and Inspection
+
+Purpose
+
+Describe the operational steps before assigning a surveyor.
+
+Pre-Assignment Checks
+
+- Confirm that the claim ID and policy lookup result are available.
+- Check the incident date against the policy period; refer exceptions for review.
+- Review available photographs and the damage description.
+- Confirm claimant availability and the preferred inspection location.
+- Identify whether specialist inspection is required.
+
+Procedure
+
+1. Assign a surveyor based on the service region and current workload.
+2. Record the surveyor ID, assignment timestamp and expected inspection date.
+3. Make the evidence pack available through the authorised claims workflow.
+4. Update the claim status to surveyor_assigned.
+
+Control Points
+
+Surveyor assignment does not mean that a claim is approved or payable. If evidence is missing, record the missing items and request follow-up.

@@ -1,0 +1,24 @@
+Escalation and Fraud Indicator Handling
+
+Purpose
+
+Define safe routing when claim facts conflict or require additional scrutiny.
+
+Indicators for Review
+
+- Incident date outside the policy period or inconsistent dates across records.
+- Damage description that conflicts with photographs or another case record.
+- Possible pre-existing damage or repeated unexplained claims.
+- Missing mandatory evidence or policy schedule.
+- A tool result that conflicts with a retrieved policy clause.
+
+Procedure
+
+1. Record the indicator as an observation, not as a finding of fraud.
+2. Attach relevant source references and tool outputs.
+3. Set the claim status to pending_human_review.
+4. A reviewer decides whether to request more information or escalate under the internal process.
+
+Restrictions
+
+The language model must not label a claimant fraudulent. A claim must not be rejected solely because an indicator is present. Restricted case information must not be disclosed to an unauthorised role.

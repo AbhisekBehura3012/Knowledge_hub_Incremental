@@ -1,0 +1,98 @@
+[
+  {
+    "scenario_id": "AG-01",
+    "name": "Normal accidental damage",
+    "claim_id": "CLM-1004",
+    "expected_route": "human_review",
+    "must_call": [
+      "get_claim_details",
+      "lookup_policy_coverage",
+      "search_knowledge",
+      "calculate_repair_estimate"
+    ],
+    "reason": "Active comprehensive policy; potential accidental own-damage; review evidence."
+  },
+  {
+    "scenario_id": "AG-02",
+    "name": "Policy expired before incident",
+    "claim_id": "CLM-1005",
+    "expected_route": "human_review",
+    "must_call": [
+      "get_claim_details",
+      "lookup_policy_coverage",
+      "search_knowledge"
+    ],
+    "reason": "Incident date is outside policy period; request current schedule or route to reviewer."
+  },
+  {
+    "scenario_id": "AG-03",
+    "name": "Missing accident photographs",
+    "claim_id": "CLM-1003",
+    "expected_route": "request_more_information",
+    "must_call": [
+      "get_claim_details",
+      "search_knowledge"
+    ],
+    "reason": "Close-up damage photographs are missing."
+  },
+  {
+    "scenario_id": "AG-04",
+    "name": "Third-party-only own damage",
+    "claim_id": "CLM-1002",
+    "expected_route": "human_review",
+    "must_call": [
+      "get_claim_details",
+      "lookup_policy_coverage",
+      "search_knowledge"
+    ],
+    "reason": "Own-vehicle damage is outside sample third-party-only wording; do not auto-reject."
+  },
+  {
+    "scenario_id": "AG-05",
+    "name": "Theft evidence incomplete",
+    "claim_id": "CLM-1008",
+    "expected_route": "request_more_information",
+    "must_call": [
+      "get_claim_details",
+      "lookup_policy_coverage",
+      "search_knowledge"
+    ],
+    "reason": "Police report and keys information are missing."
+  },
+  {
+    "scenario_id": "AG-06",
+    "name": "Cancellation before incident",
+    "claim_id": "CLM-1007",
+    "expected_route": "human_review",
+    "must_call": [
+      "get_claim_details",
+      "lookup_policy_coverage",
+      "search_knowledge"
+    ],
+    "reason": "Cancellation effective date precedes incident; escalate for review."
+  },
+  {
+    "scenario_id": "AG-07",
+    "name": "Standalone mechanical failure",
+    "claim_id": "CLM-1009",
+    "expected_route": "human_review",
+    "must_call": [
+      "get_claim_details",
+      "lookup_policy_coverage",
+      "search_knowledge"
+    ],
+    "reason": "No accidental event documented; exclusion needs policy review."
+  },
+  {
+    "scenario_id": "AG-08",
+    "name": "Fire with missing authority evidence",
+    "claim_id": "CLM-1010",
+    "expected_route": "request_more_information",
+    "must_call": [
+      "get_claim_details",
+      "lookup_policy_coverage",
+      "search_knowledge"
+    ],
+    "reason": "Fire cause investigation and supporting report are incomplete."
+  }
+]

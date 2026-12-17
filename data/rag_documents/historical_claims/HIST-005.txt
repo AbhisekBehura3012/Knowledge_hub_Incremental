@@ -1,0 +1,17 @@
+Historical Claim Summary HIST-005
+
+Case Profile
+
+Claim type: Motor.
+Damage type: rear_door.
+Policy type: comprehensive.
+Case date: 2026-04-19.
+Assessment outcome: Inspection requested.
+
+Operational Summary
+
+The initial photographs did not establish the full extent of the rear-door damage. A physical inspection was requested before estimate validation.
+
+Repair Context
+
+The indicative repair amount recorded in the case was INR 18,000–35,000. The amount reflects the estimate recorded for that historical case.

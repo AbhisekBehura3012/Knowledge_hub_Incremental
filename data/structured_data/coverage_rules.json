@@ -1,0 +1,48 @@
+{
+  "rule_set_id": "MOTOR-COVERAGE-TRAINING-1.0",
+  "rules": [
+    {
+      "rule_id": "PERIOD-001",
+      "condition": "incident date before effective date or after expiry date",
+      "result": "not_covered",
+      "reason": "Incident is outside recorded policy period."
+    },
+    {
+      "rule_id": "CANCEL-001",
+      "condition": "cancellation effective date is on or before incident date",
+      "result": "not_covered",
+      "reason": "Policy was cancelled before the incident date."
+    },
+    {
+      "rule_id": "TP-OWN-001",
+      "condition": "third_party_only policy and damage is to insured vehicle",
+      "result": "not_covered",
+      "reason": "Third-party-only wording excludes own-vehicle damage."
+    },
+    {
+      "rule_id": "OD-ACC-001",
+      "condition": "active comprehensive policy and accidental body damage",
+      "result": "needs_review",
+      "reason": "Potential own-damage cover; inspection and exclusions review required."
+    },
+    {
+      "rule_id": "WEAR-001",
+      "condition": "wear_and_tear or mechanical breakdown without insured accident",
+      "result": "not_covered",
+      "reason": "Sample policy excludes wear and tear and standalone mechanical breakdown."
+    },
+    {
+      "rule_id": "THEFT-001",
+      "condition": "theft with active comprehensive policy",
+      "result": "needs_review",
+      "reason": "Authority report and required evidence must be checked."
+    },
+    {
+      "rule_id": "FIRE-001",
+      "condition": "fire damage with active comprehensive policy",
+      "result": "needs_review",
+      "reason": "Cause and supporting authority evidence require investigation."
+    }
+  ],
+  "implementation_note": "Rules are deterministic training examples only. Return needs_review for unmatched or ambiguous conditions."
+}

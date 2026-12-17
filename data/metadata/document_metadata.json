@@ -1,0 +1,212 @@
+[
+  {
+    "document_id": "POL-001",
+    "source_type": "policy",
+    "title": "Comprehensive Motor Policy",
+    "file_pdf": "rag_documents/policies/POL-001_comprehensive_motor_policy.pdf",
+    "file_txt_mirror": "rag_documents/policies/POL-001_comprehensive_motor_policy.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared",
+    "effective_date": null,
+    "expiry_date": null
+  },
+  {
+    "document_id": "POL-002",
+    "source_type": "policy",
+    "title": "Third-Party Only Motor Policy",
+    "file_pdf": "rag_documents/policies/POL-002_third-party_only_motor_policy.pdf",
+    "file_txt_mirror": "rag_documents/policies/POL-002_third-party_only_motor_policy.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared",
+    "effective_date": null,
+    "expiry_date": null
+  },
+  {
+    "document_id": "POL-003",
+    "source_type": "policy",
+    "title": "Own-Damage Coverage Endorsement",
+    "file_pdf": "rag_documents/policies/POL-003_own-damage_coverage_endorsement.pdf",
+    "file_txt_mirror": "rag_documents/policies/POL-003_own-damage_coverage_endorsement.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared",
+    "effective_date": null,
+    "expiry_date": null
+  },
+  {
+    "document_id": "POL-004",
+    "source_type": "policy",
+    "title": "Theft and Fire Coverage Wording",
+    "file_pdf": "rag_documents/policies/POL-004_theft_and_fire_coverage_wording.pdf",
+    "file_txt_mirror": "rag_documents/policies/POL-004_theft_and_fire_coverage_wording.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared",
+    "effective_date": null,
+    "expiry_date": null
+  },
+  {
+    "document_id": "POL-005",
+    "source_type": "policy",
+    "title": "Deductibles, Limits and Depreciation Schedule",
+    "file_pdf": "rag_documents/policies/POL-005_deductibles_limits_and_depreciation_schedule.pdf",
+    "file_txt_mirror": "rag_documents/policies/POL-005_deductibles_limits_and_depreciation_schedule.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared",
+    "effective_date": null,
+    "expiry_date": null
+  },
+  {
+    "document_id": "POL-006",
+    "source_type": "policy",
+    "title": "Policy Period, Renewal and Cancellation Rules",
+    "file_pdf": "rag_documents/policies/POL-006_policy_period_renewal_and_cancellation_rules.pdf",
+    "file_txt_mirror": "rag_documents/policies/POL-006_policy_period_renewal_and_cancellation_rules.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared",
+    "effective_date": null,
+    "expiry_date": null
+  },
+  {
+    "document_id": "SOP-001",
+    "source_type": "sop",
+    "title": "New Claim Registration Checklist",
+    "file_pdf": "rag_documents/sops/SOP-001_new_claim_registration_checklist.pdf",
+    "file_txt_mirror": "rag_documents/sops/SOP-001_new_claim_registration_checklist.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared"
+  },
+  {
+    "document_id": "SOP-002",
+    "source_type": "sop",
+    "title": "Accident Evidence and Photograph Requirements",
+    "file_pdf": "rag_documents/sops/SOP-002_accident_evidence_and_photograph_requirements.pdf",
+    "file_txt_mirror": "rag_documents/sops/SOP-002_accident_evidence_and_photograph_requirements.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared"
+  },
+  {
+    "document_id": "SOP-003",
+    "source_type": "sop",
+    "title": "Surveyor Assignment and Inspection",
+    "file_pdf": "rag_documents/sops/SOP-003_surveyor_assignment_and_inspection.pdf",
+    "file_txt_mirror": "rag_documents/sops/SOP-003_surveyor_assignment_and_inspection.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared"
+  },
+  {
+    "document_id": "SOP-004",
+    "source_type": "sop",
+    "title": "Repair Estimate Validation",
+    "file_pdf": "rag_documents/sops/SOP-004_repair_estimate_validation.pdf",
+    "file_txt_mirror": "rag_documents/sops/SOP-004_repair_estimate_validation.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared"
+  },
+  {
+    "document_id": "SOP-005",
+    "source_type": "sop",
+    "title": "Escalation and Fraud Indicator Handling",
+    "file_pdf": "rag_documents/sops/SOP-005_escalation_and_fraud_indicator_handling.pdf",
+    "file_txt_mirror": "rag_documents/sops/SOP-005_escalation_and_fraud_indicator_handling.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "shared"
+  },
+  {
+    "document_id": "HIST-001",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-001",
+    "file_pdf": "rag_documents/historical_claims/HIST-001.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-001.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-02-14"
+  },
+  {
+    "document_id": "HIST-002",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-002",
+    "file_pdf": "rag_documents/historical_claims/HIST-002.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-002.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-03-08"
+  },
+  {
+    "document_id": "HIST-003",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-003",
+    "file_pdf": "rag_documents/historical_claims/HIST-003.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-003.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-03-22"
+  },
+  {
+    "document_id": "HIST-004",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-004",
+    "file_pdf": "rag_documents/historical_claims/HIST-004.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-004.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-04-02"
+  },
+  {
+    "document_id": "HIST-005",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-005",
+    "file_pdf": "rag_documents/historical_claims/HIST-005.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-005.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-04-19"
+  },
+  {
+    "document_id": "HIST-006",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-006",
+    "file_pdf": "rag_documents/historical_claims/HIST-006.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-006.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-05-11"
+  },
+  {
+    "document_id": "HIST-007",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-007",
+    "file_pdf": "rag_documents/historical_claims/HIST-007.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-007.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-06-07"
+  },
+  {
+    "document_id": "HIST-008",
+    "source_type": "historical_claim",
+    "title": "Historical Claim Summary HIST-008",
+    "file_pdf": "rag_documents/historical_claims/HIST-008.pdf",
+    "file_txt_mirror": "rag_documents/historical_claims/HIST-008.txt",
+    "version": "1.0",
+    "department": "motor_claims",
+    "access_level": "claims_reviewer",
+    "created_date": "2026-07-16"
+  }
+]
